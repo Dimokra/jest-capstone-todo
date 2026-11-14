@@ -1,0 +1,1 @@
+export const countActive = (tasks) => tasks.filter((t) => t.done === false).length

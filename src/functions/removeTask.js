@@ -1,0 +1,1 @@
+export const removeTask = (tasks, title) => ([...tasks].filter((t) => t.title !== title))
